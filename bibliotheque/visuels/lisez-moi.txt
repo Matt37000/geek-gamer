@@ -1,0 +1,3 @@
+Mettez ici les illustrations et photos des jeux.
+Le nom du fichier devient le nom affiché dans la liste de l’application (ex : Lorcana.png).
+Ce fichier texte est ignoré, vous pouvez le laisser.
